@@ -750,7 +750,10 @@
               <div class="contact-form-card">
                 <h3 class="form-title">Send me a message</h3>
                 <p class="form-subtitle">I'll get back to you as soon as possible!</p>
-                <form class="contact-form" id="contactForm">
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xblzzwlv" method="POST">
+                      <!-- Formspree configuration -->
+                      <input type="hidden" name="_captcha" value="true">
+                      
                       <div class="row">
                         <div class="col-md-6 mb-4">
                           <div class="form-group" data-placeholder="Full Name">
@@ -758,7 +761,7 @@
                               type="text"
                               class="form-control-custom"
                               id="fullName"
-                              name="fullName"
+                              name="name"
                               placeholder=""
                               required
                             />
@@ -858,7 +861,6 @@
   </div>
 </div>
 <div class="toast-container" id="toastContainer"></div>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 <script src="script.js"></script>
   </body>
 </html>

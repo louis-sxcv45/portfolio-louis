@@ -227,11 +227,35 @@ AOS.init({
       }
     });
   });
+  // Simple form handling for focus states
+  document.querySelectorAll('.form-control-custom').forEach(input => {
+    input.addEventListener('focus', function() {
+      this.parentElement.classList.add('focused');
+    });
+    
+    input.addEventListener('blur', function() {
+      if (!this.value.trim()) {
+        this.parentElement.classList.remove('focused');
+        this.parentElement.classList.remove('has-content');
+      } else {
+        this.parentElement.classList.add('has-content');
+      }
+    });
+    
+    if (input.value.trim()) {
+      input.parentElement.classList.add('has-content');
+    }
+    
+    input.addEventListener('input', function() {
+      if (this.value.trim()) {
+        this.parentElement.classList.add('has-content');
+      } else {
+        this.parentElement.classList.remove('has-content');
+      }
+    });
+  });
 
-  (function(){
-    emailjs.init("bYROgV2nH5wwJ_v6k");
-  })();
-
+  // Toast notification function
   function showToast(message, type = 'success') {
     const toastContainer = document.getElementById('toastContainer');
     
@@ -259,92 +283,80 @@ AOS.init({
     }, 5000);
   }
 
-  document.getElementById('contactForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-    
+  // Contact form submission with AJAX
+  document.addEventListener('DOMContentLoaded', function() {
+    const contactForm = document.getElementById('contactForm');
     const submitBtn = document.getElementById('submitBtn');
-    const btnText = submitBtn.querySelector('.btn-text');
-    const btnLoading = submitBtn.querySelector('.btn-loading');
     
-    btnText.style.display = 'none';
-    btnLoading.style.display = 'inline-block';
-    submitBtn.disabled = true;
-    
-    const fullName = document.getElementById('fullName').value;
-    const email = document.getElementById('email').value;
-    const subject = document.getElementById('subject').value;
-    const message = document.getElementById('message').value;
-    
-    if (!fullName || !email || !subject || !message) {
-      showToast('Please fill in all fields', 'error');
-      // Reset button state
-      btnText.style.display = 'inline-block';
-      btnLoading.style.display = 'none';
-      submitBtn.disabled = false;
-      return;
-    }
-    
-    emailjs.init('bYROgV2nH5wwJ_v6k');
-    
-    const templateParams = {
-      from_name: fullName,
-      sender_email: email,
-      subject: subject,
-      user_message: message,
-      reply_to: email,
-      to_name: 'Louis Laskar Ginting'
-    };
-    
-    emailjs.send('service_2ppeh68', 'template_gnrwtay', templateParams)
-      .then(function(response) {
-        console.log('SUCCESS!', response.status, response.text);
+    if (contactForm && submitBtn) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // Prevent default form submission
         
-        document.getElementById('contactForm').reset();
+        console.log('Form submission intercepted'); // Debug log
         
-        document.querySelectorAll('.form-group').forEach(group => {
-          group.classList.remove('focused');
-          group.classList.remove('has-content');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoading = submitBtn.querySelector('.btn-loading');
+        
+        // Show loading state
+        btnText.style.display = 'none';
+        btnLoading.style.display = 'inline-block';
+        submitBtn.disabled = true;
+        
+        // Get form data
+        const formData = new FormData(contactForm);
+        
+        // Debug: Log form data
+        console.log('Form data being sent:');
+        for (let [key, value] of formData.entries()) {
+          console.log(key, value);
+        }
+        
+        // Submit form using fetch
+        fetch(contactForm.action, {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Accept': 'application/json'
+          }
+        })
+        .then(response => {
+          console.log('Response status:', response.status); // Debug log
+          
+          if (response.ok) {
+            // Success
+            console.log('Form submitted successfully!'); // Debug log
+            showToast('Message sent successfully! I\'ll get back to you soon.', 'success');
+            contactForm.reset();
+            
+            // Reset form states
+            document.querySelectorAll('.form-group').forEach(group => {
+              group.classList.remove('focused');
+              group.classList.remove('has-content');
+            });
+          } else {
+            // Handle Formspree validation errors
+            return response.json().then(data => {
+              if (data.errors) {
+                const errorMessages = data.errors.map(error => error.message).join(', ');
+                throw new Error(errorMessages);
+              } else {
+                throw new Error('Failed to send message');
+              }
+            });
+          }
+        })
+        .catch(error => {
+          console.error('Error:', error);
+          showToast('Failed to send message. Please try again or contact me directly.', 'error');
+        })
+        .finally(() => {
+          // Reset button state
+          btnText.style.display = 'inline-block';
+          btnLoading.style.display = 'none';
+          submitBtn.disabled = false;
         });
-        
-        showToast('Message sent successfully! I\'ll get back to you soon.', 'success');
-        
-      }, function(error) {
-        console.log('FAILED...', error);
-        
-        showToast('Failed to send message. Please try again or contact me directly.', 'error');
-      })
-      .finally(function() {
-        btnText.style.display = 'inline-block';
-        btnLoading.style.display = 'none';
-        submitBtn.disabled = false;
       });
-  });
-
-  document.querySelectorAll('.form-control-custom').forEach(input => {
-    input.addEventListener('focus', function() {
-      this.parentElement.classList.add('focused');
-    });
-    
-    input.addEventListener('blur', function() {
-      if (!this.value.trim()) {
-        this.parentElement.classList.remove('focused');
-        this.parentElement.classList.remove('has-content');
-      } else {
-        this.parentElement.classList.add('has-content');
-      }
-    });
-    
-    if (input.value.trim()) {
-      input.parentElement.classList.add('has-content');
     }
-    
-    input.addEventListener('input', function() {
-      if (this.value.trim()) {
-        this.parentElement.classList.add('has-content');
-      } else {
-        this.parentElement.classList.remove('has-content');
-      }
-    });
   });
 
   function openEmail() {
