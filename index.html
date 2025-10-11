@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Louis Laskar Ginting</title>
+    <link rel="shortcut icon" href="assets/logo-name.png" type="image/x-icon">
+    
+    <link
+      href="bootstrap-5.3.8-dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand sumeru-brand" href="#home">
+          <span class="brand-name">LOUIS</span>
+          <span class="brand-subtitle">Portfolio</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+        <section id="home" class="hero-section d-flex align-items-center">
+      <div class="hero-overlay"></div>
+      <div class="animated-bg">
+        <div class="leaf leaf-1"></div>
+        <div class="leaf leaf-2"></div>
+        <div class="leaf leaf-3"></div>
+        <div class="leaf leaf-4"></div>
+        <div class="leaf leaf-5"></div>
+      </div>
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-6" data-aos="fade-right">
+            <h1 class="hero-title">
+              Hi there! I'm  <br />
+              <span class="text-gradient">Louis Laskar Ginting</span>
+            </h1>
+            <p class="hero-subtitle">Aspiring Fullstack Mobile Developer</p>
+            <p class="hero-description">
+               I build scalable mobile and web applications with a focus on performance and user experience.
+            </p>
+            <div class="hero-buttons">
+              <a href="#portfolio" class="btn btn-primary-custom">
+                <i class="fas fa-folder-open"></i> View Projects
+              </a>
+              <a href="#contact" class="btn btn-secondary-custom">
+                <i class="fas fa-envelope"></i> Contact Me
+              </a>
+            </div>
+            <div class="hero-social">
+              <a href="https://github.com/louis-sxcv45" class="social-link"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/louislaskarginting-/" class="social-link"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="social-link" onclick="openEmail()" title="Send Email"
+                ><i class="fas fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="hero-illustration">
+              <div class="floating-card card-1">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <div class="floating-card card-2">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <div class="floating-card card-3">
+                <i class="fas fa-server"></i>
+              </div>
+              <div class="hero-image-wrapper">
+                <div class="glow-effect"></div>
+                <svg class="hero-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                  <rect class="code-editor" x="50" y="80" width="400" height="340" rx="15" fill="rgba(31, 41, 55, 0.9)" stroke="url(#gradient1)" stroke-width="2"/>
+                  <rect x="50" y="80" width="400" height="40" rx="15" fill="rgba(16, 185, 129, 0.2)"/>
+                  <circle cx="75" cy="100" r="6" fill="#ef4444"/>
+                  <circle cx="95" cy="100" r="6" fill="#f59e0b"/>
+                  <circle cx="115" cy="100" r="6" fill="#10b981"/>
+                  <g class="code-lines">
+                    <rect class="code-line line-1" x="70" y="150" width="120" height="8" rx="4" fill="url(#gradient1)"/>
+                    <rect class="code-line line-2" x="90" y="170" width="180" height="8" rx="4" fill="url(#gradient2)"/>
+                    <rect class="code-line line-3" x="90" y="190" width="150" height="8" rx="4" fill="url(#gradient1)"/>
+                    <rect class="code-line line-4" x="70" y="210" width="100" height="8" rx="4" fill="url(#gradient2)"/>
+                    <rect class="code-line line-5" x="70" y="250" width="140" height="8" rx="4" fill="url(#gradient1)"/>
+                    <rect class="code-line line-6" x="90" y="270" width="200" height="8" rx="4" fill="url(#gradient2)"/>
+                    <rect class="code-line line-7" x="90" y="290" width="160" height="8" rx="4" fill="url(#gradient1)"/>
+                    <rect class="code-line line-8" x="90" y="310" width="130" height="8" rx="4" fill="url(#gradient2)"/>
+                    <rect class="code-line line-9" x="70" y="330" width="110" height="8" rx="4" fill="url(#gradient1)"/>
+                    <rect class="code-line line-10" x="70" y="370" width="180" height="8" rx="4" fill="url(#gradient2)"/>
+                  </g>
+                  <g class="floating-icon icon-1">
+                    <circle cx="380" cy="150" r="25" fill="url(#gradient1)" opacity="0.3"/>
+                    <text x="380" y="160" text-anchor="middle" font-size="24" fill="#fff">{ }</text>
+                  </g>
+                  <g class="floating-icon icon-2">
+                    <circle cx="100" cy="380" r="25" fill="url(#gradient2)" opacity="0.3"/>
+                    <text x="100" y="390" text-anchor="middle" font-size="24" fill="#fff">&lt;/&gt;</text>
+                  </g>
+                  <g class="floating-icon icon-3">
+                    <circle cx="420" cy="350" r="25" fill="url(#gradient1)" opacity="0.3"/>
+                    <text x="420" y="360" text-anchor="middle" font-size="24" fill="#fff">( )</text>
+                  </g>
+                  <rect class="cursor-blink" x="220" y="290" width="3" height="10" fill="#10b981"/>
+                  <defs>
+                    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+                    </linearGradient>
+                    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="about-image-wrapper">
+              <div class="about-glow"></div>
+              <div class="profile-frame">
+                <img
+                  src="assets/louis.jpg"
+                  alt="Louis Profile"
+                  class="about-image"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="about-content text-justify">
+              <h3 class="about-name">Fullstack Mobile Developer Enthusiast</h3>
+              <p class="about-description">
+                Fresh graduate Informatics Management from Politeknik Negeri
+                Medan. Experienced in developing websites using Laravel and
+                mobile applications using Flutter or Kotlin. Highly motivated
+                and interested in pursuing a career as a Fullstack Mobile
+                Developer. Skilled in problem-solving, effective communication,
+                and collaborative teamwork to deliver innovative digital
+                solutions. Enthusiastic about continuously learning new
+                technologies and enhancing technical expertise to excel in the
+                tech industry.
+              </p>
+              <div class="about-buttons">
+                <a href="document/CV_Louis Laskar Ginting.pdf" download class="btn btn-primary-custom">
+                  <i class="fas fa-download"></i> Download CV
+                </a>
+                <a href="#portfolio" class="btn btn-outline-custom">
+                  <i class="fas fa-code"></i> View Projects
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="education" class="education-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="education-card mb-5" data-aos="fade-up">
+              <div class="education-card-header">
+                <div class="university-logo">
+                  <img src="assets/smansa.png" alt="SMA Negeri 1 Medan Logo">
+                </div>
+                <div class="education-main-info">
+                  <div class="education-period">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>June 2019 - Mei 2022</span>
+                  </div>
+                  <h3 class="education-degree">SMA Negeri 1 Medan</h3>
+                  <h4 class="education-university">Math & Science</h4>
+                  <div class="education-gpa">
+                    <div class="gpa-badge">
+                      <i class="fas fa-star"></i>
+                      <span>GPA: <strong>85,80</strong> / 100</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="education-card" data-aos="fade-up">
+              <div class="education-card-header">
+                <div class="university-logo">
+                  <img src="assets/polmed.png" alt="Politeknik Negeri Medan Logo">
+                </div>
+                <div class="education-main-info">
+                  <div class="education-period">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>October 2022 - October 2025</span>
+                  </div>
+                  <h3 class="education-degree">Politeknik Negeri Medan</h3>
+                  <h4 class="education-university">Diploma III - Informatics Management</h4>
+                  <div class="education-gpa">
+                    <div class="gpa-badge">
+                      <i class="fas fa-star"></i>
+                      <span>GPA: <strong>3.92</strong> / 4.00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="experience-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="experience-timeline">
+              <div class="experience-item" data-aos="fade-up">
+                <div class="experience-content">
+                  <div class="experience-header">
+                    <div class="company-logo">
+                      <img src="assets/bangkit.png" alt="Bangkit Academy Logo">
+                    </div>
+                    <div class="experience-info">
+                      <div class="experience-period">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Sep 2024 - Dec 2024</span>
+                      </div>
+                      <h3 class="job-title">Android Developer</h3>
+                      <h4 class="company-name">Bangkit Academy</h4>
+                      <div class="job-type">
+                        <span class="type-badge apprenticeship">Apprenticeship</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="experience-description">
+                    <ul class="responsibilities">
+                      <li>Developed Android applications using Kotlin, from fundamental to intermediate levels</li>
+                      <li>Integrating machine learning using TensorFlow Lite, ML Kit, and Generative AI</li>
+                      <li>Built CulTour App, a tourism application featuring weather prediction and an AI-powered chatbot</li>
+                      <li>Collaborated with capstone project team members from Machine Learning and Cloud Computing cohorts</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="experience-item" data-aos="fade-up">
+                <div class="experience-content">
+                  <div class="experience-header">
+                    <div class="company-logo">
+                      <img src="assets/dpmptsp.png" alt="DPMPTSP Sumatera Utara Logo">
+                    </div>
+                    <div class="experience-info">
+                      <div class="experience-period">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Jan 2025 - Mar 2025</span>
+                      </div>
+                      <h3 class="job-title">Mobile Developer</h3>
+                      <h4 class="company-name">DPMPTSP Provinsi Sumatera Utara</h4>
+                      <div class="job-type">
+                        <span class="type-badge internship">Internship</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="experience-description">
+                    <ul class="responsibilities">
+                      <li>Developed a mobile application for employee performance evaluation using Flutter</li>
+                      <li>Integrated Firebase as the backend for the mobile application</li>
+                      <li>Performed debugging and troubleshooting to ensure application stability</li>
+                      <li>Collaborated with government stakeholders to meet project requirements</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="portfolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <h2 class="section-title">Portfolio Showcase</h2>
+          <p class="section-subtitle">
+            Explore my projects, certifications, and technical skills
+          </p>
+        </div>
+        <div class="portfolio-tabs" data-aos="fade-up">
+          <ul
+            class="nav nav-pills justify-content-center"
+            id="portfolioTabs"
+            role="tablist"
+          >
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="projects-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#projects"
+                type="button"
+              >
+                <i class="fas fa-code"></i> Projects
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="certificates-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#certificates"
+                type="button"
+              >
+                <i class="fas fa-award"></i> Certificates
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="techstack-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#techstack"
+                type="button"
+              >
+                <i class="fas fa-layer-group"></i> Tech Stack
+              </button>
+            </li>
+          </ul>
+        </div>
+        <div class="tab-content" id="portfolioTabContent">
+          <div class="tab-pane fade show active" id="projects" role="tabpanel">
+            <div class="row g-4 mt-3">
+              <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                <article class="project-card">
+                  <div class="project-image">
+                    <img
+                      src="assets/cultour.png"
+                      alt="CulTour Application - Tourism app with weather prediction and AI chatbot"
+                    />
+                  </div>
+                  <div class="project-content">
+                    <h3 class="project-title">CulTour Application</h3>
+                    <p class="project-description">
+                          Travel assistant app providing destination info, weather forecasts, and cultural tips. 
+                          Built with Kotlin for Android with authentication and chatbot API integration.
+                    </p>
+                    <div class="project-tech-stack">
+                      <span class="tech-tag">Kotlin</span>
+                      <span class="tech-tag">Android</span>
+                      <span class="tech-tag">REST API</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://github.com/CulTour-App/CulTour-Application" 
+                         class="btn-link"
+                         target="_blank"
+                         rel="noopener">
+                        <i class="fab fa-github"></i>
+                      </a>
+                      <a href="#" 
+                         class="btn-link"
+                         target="_blank"
+                         rel="noopener">
+                        <i class="fas fa-external-link-alt"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <article class="project-card">
+                  <div class="project-image">
+                    <img
+                      src="assets/gastro-go.jpg"
+                      alt="Gastro Go Application - Restaurant finder app with search functionality"
+                    />
+                  </div>
+                  <div class="project-content">
+                    <h3 class="project-title">Gastro Go Application</h3>
+                    <p class="project-description">
+                        Restaurant finder app with search, theme switching, and local notification features. 
+                        Built with Flutter using Provider and REST API integration.
+                    </p>
+                    <div class="project-tech-stack">
+                      <span class="tech-tag">Flutter</span>
+                      <span class="tech-tag">Android</span>
+                      <span class="tech-tag">REST API</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://github.com/louis-sxcv45/Gastro-Go-Application" 
+                         class="btn-link"
+                         target="_blank"
+                         rel="noopener">
+                        <i class="fab fa-github"></i>
+                      </a>
+                      <a href="#" 
+                         class="btn-link"
+                         target="_blank"
+                         rel="noopener">
+                        <i class="fas fa-external-link-alt"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
+                <article class="project-card">
+                  <div class="project-image">
+                    <img
+                      src="assets/drip-store.jpg"
+                      alt="Drip Store Application - E-commerce mobile app with modern navigation"
+                    />
+                  </div>
+                  <div class="project-content">
+                    <h3 class="project-title">Drip Store Application</h3>
+                    <p class="project-description">
+                      Marketplace app for shoes and clothing with product search and Midtrans payment gateway integration. 
+                      Built with Flutter using GoRouter navigation, Provider state management, and REST API integration.
+                    </p>
+                    <div class="project-tech-stack">
+                      <span class="tech-tag">Flutter</span>
+                      <span class="tech-tag">Android</span>
+                      <span class="tech-tag">REST API</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://github.com/louis-sxcv45/drip-store-application" 
+                         class="btn-link"
+                         target="_blank"
+                         rel="noopener">
+                        <i class="fab fa-github"></i>
+                      </a>
+                      <a href="#" 
+                         class="btn-link"
+                         target="_blank"
+                         rel="noopener">
+                        <i class="fas fa-external-link-alt"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="text-center mt-4" data-aos="fade-up">
+              <a href="https://github.com/louis-sxcv45?tab=repositories" target="_blank" class="btn btn-outline-custom">
+                <i class="fab fa-github"></i> See All Projects on GitHub
+              </a>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="certificates" role="tabpanel">
+            <div class="row g-4 mt-3">
+              <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                <div class="certificate-card">
+                  <div class="certificate-image">
+                    <img src="assets/certificate-flutter-fundamentals.png" alt="Fundamentals of Flutter Development Certificate Preview" />
+                  </div>
+                  <h4>Fundamentals of Flutter Development</h4>
+                  <p class="certificate-issuer">Dicoding Indonesia</p>
+                  <button class="btn-link view-certificate" data-certificate="document/certificate-flutter-fundamentals.pdf">
+                    View Certificate <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <div class="certificate-card">
+                  <div class="certificate-image">
+                    <img src="assets/certificate-mobile-programmer.png" alt="Junior Mobile Programmer Certificate Preview" />
+                  </div>
+                  <h4>Junior Mobile Programmer</h4>
+                  <p class="certificate-issuer">BNSP (Badan Nasional Sertifikasi Profesi)</p>
+                  <button class="btn-link view-certificate" data-certificate="document/certificate-mobile-programmer.pdf">
+                    View Certificate <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
+              <div class="certificate-card">
+                  <div class="certificate-image">
+                    <img src="assets/certificate-bangkit.png" alt="Certificate of Completion – Android Development Cohort Preview" />
+                  </div>
+                  <h4>Certificate of Completion – Android Development Cohort</h4>
+                  <p class="certificate-issuer">Bangkit Academy</p>
+                  <button class="btn-link view-certificate" data-certificate="document/certificate-bangkit.pdf">
+                    View Certificate <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <div class="certificate-card">
+                  <div class="certificate-image">
+                    <img src="assets/certificate-ml-android.png" alt="Implementing Machine Learning for Android Certificate Preview" />
+                  </div>
+                  <h4>Implementing Machine Learning for Android</h4>
+                  <p class="certificate-issuer">Dicoding Indonesia</p>
+                  <button class="btn-link view-certificate" data-certificate="document/certificate-ml-android.pdf">
+                    View Certificate <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <div class="certificate-card">
+                  <div class="certificate-image">
+                    <img src="assets/certificate-kotlin-basic.png" alt="Basic Kotlin Programming Certificate Preview" />
+                  </div>
+                  <h4>Basic Kotlin Programming</h4>
+                  <p class="certificate-issuer">Dicoding Indonesia</p>
+                  <button class="btn-link view-certificate" data-certificate="document/certificate-kotlin-basic.pdf">
+                    View Certificate <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="500"
+              >
+                <div class="certificate-card">
+                  <div class="certificate-image">
+                    <img src="assets/certificate-android-fundamentals.png" alt="Android App Fundamentals Certificate Preview" />
+                  </div>
+                  <h4>Android App Fundamentals</h4>
+                  <p class="certificate-issuer">Dicoding Indonesia</p>
+                  <button class="btn-link view-certificate" data-certificate="document/certificate-android-fundamentals.pdf">
+                    View Certificate <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="text-center mt-4" data-aos="fade-up">
+              <a href="https://www.linkedin.com/in/louislaskarginting-/details/certifications/" target="_blank" class="btn btn-outline-custom">
+                <i class="fab fa-linkedin"></i> See All Certificates on LinkedIn
+              </a>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="techstack" role="tabpanel">
+            <div class="row g-3 mt-3">
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up">
+                <div class="tech-card android-studio-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio">
+                  </div>
+                  <h6>Android Studio</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="50">
+                <div class="tech-card firebase-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+                  </div>
+                  <h6>Firebase</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-card mysql-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                  </div>
+                  <h6>MySQL</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="tech-card postman-tech">
+                  <div class="tech-icon">
+                    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman">
+                  </div>
+                  <h6>Postman</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="tech-card git-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                  </div>
+                  <h6>Git</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="250">
+                <div class="tech-card github-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" alt="GitHub" style="filter: invert(1);">
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="tech-card figma-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+                  </div>
+                  <h6>Figma</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="350">
+                <div class="tech-card laragon-tech">
+                  <div class="tech-icon">
+                    <img src="assets/laragon.webp" alt="Laragon">
+                  </div>
+                  <h6>Laragon</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="tech-card vscode-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+                  </div>
+                  <h6>VS Code</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="450">
+                <div class="tech-card flutter-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">
+                  </div>
+                  <h6>Flutter</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="500">
+                <div class="tech-card laravel-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel">
+                  </div>
+                  <h6>Laravel</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="550">
+                <div class="tech-card bootstrap-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+                  </div>
+                  <h6>Bootstrap</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="600">
+                <div class="tech-card cpp-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                  </div>
+                  <h6>C++</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="650">
+                <div class="tech-card dart-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart">
+                  </div>
+                  <h6>Dart</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="700">
+                <div class="tech-card java-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                  </div>
+                  <h6>Java</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="750">
+                <div class="tech-card kotlin-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin">
+                  </div>
+                  <h6>Kotlin</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="800">
+                <div class="tech-card php-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+                  </div>
+                  <h6>PHP</h6>
+                </div>
+              </div>
+              <div class="col-lg-2 col-md-3 col-sm-4 col-6" data-aos="fade-up" data-aos-delay="850">
+                <div class="tech-card sql-tech">
+                  <div class="tech-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
+                  </div>
+                  <h6>SQL</h6>
+                </div>
+              </div>
+            </div>
+          </div>  
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            I'm currently seeking new opportunities. Let's discuss how I can contribute to your team!
+          </p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8" data-aos="fade-up">
+            <div class="contact-wrapper">
+              <div class="contact-form-card">
+                <h3 class="form-title">Send me a message</h3>
+                <p class="form-subtitle">I'll get back to you as soon as possible!</p>
+                <form class="contact-form" id="contactForm">
+                      <div class="row">
+                        <div class="col-md-6 mb-4">
+                          <div class="form-group" data-placeholder="Full Name">
+                            <input
+                              type="text"
+                              class="form-control-custom"
+                              id="fullName"
+                              name="fullName"
+                              placeholder=""
+                              required
+                            />
+                          </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                          <div class="form-group" data-placeholder="Email Address">
+                            <input
+                              type="email"
+                              class="form-control-custom"
+                              id="email"
+                              name="email"
+                              placeholder=""
+                              required
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-group" data-placeholder="Subject">
+                          <input
+                            type="text"
+                            class="form-control-custom"
+                            id="subject"
+                            name="subject"
+                            placeholder=""
+                            required
+                          />
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-group" data-placeholder="Your Message">
+                          <textarea
+                            class="form-control-custom"
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder=""
+                            required
+                            style="min-height: 150px;"
+                          ></textarea>
+                        </div>
+                      </div>
+                      <button type="submit" class="btn btn-primary-custom w-100" id="submitBtn">
+                        <span class="btn-text">
+                          <i class="fas fa-paper-plane"></i> Send Message
+                        </span>
+                        <span class="btn-loading" style="display: none;">
+                          <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 text-center">
+            <div class="footer-social">
+              <a href="https://linkedin.com/in/your-profile" class="footer-social-link" target="_blank" rel="noopener noreferrer"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="https://github.com/your-username" class="footer-social-link" target="_blank" rel="noopener noreferrer"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" class="footer-social-link" onclick="openEmail()" title="Send Email"
+                ><i class="fas fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Louis Laskar Ginting</p>
+        </div>
+      </div>
+    </footer>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<div id="certificateModal" class="certificate-modal">
+  <div class="certificate-modal-content">
+    <div class="certificate-modal-header">
+      <h3 id="certificateTitle">Certificate</h3>
+      <span class="certificate-modal-close">&times;</span>
+    </div>
+    <div class="certificate-modal-body">
+      <iframe id="certificatePDF" src="" frameborder="0"></iframe>
+      <img id="certificateImage" src="" alt="Certificate" style="display: none;" />
+    </div>
+    <div class="certificate-modal-footer">
+    </div>
+  </div>
+</div>
+<div class="toast-container" id="toastContainer"></div>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+  </body>
+</html>
